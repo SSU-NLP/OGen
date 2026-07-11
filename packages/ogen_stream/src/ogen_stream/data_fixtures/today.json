@@ -1,0 +1,16 @@
+{
+  "title": "오늘의 요약",
+  "schema": {
+    "user": {"type": "string"},
+    "email": {"type": "string", "pii": true},
+    "plan": {"type": "categorical"},
+    "mrr": {"type": "number"},
+    "status": {"type": "categorical"}
+  },
+  "rows": [
+    {"user": "김하늘", "email": "h.kim@example.com", "plan": "Pro", "mrr": 49000, "status": "active"},
+    {"user": "이도윤", "email": "doyun@example.com", "plan": "Free", "mrr": 0, "status": "trial"},
+    {"user": "박서연", "email": "seoyeon@example.com", "plan": "Enterprise", "mrr": 290000, "status": "active"},
+    {"user": "최민준", "email": "minjun@example.com", "plan": "Pro", "mrr": 49000, "status": "churned"}
+  ]
+}

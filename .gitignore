@@ -1,0 +1,39 @@
+# ---- Dependencies & build artifacts ----
+node_modules
+.venv
+**/__pycache__
+**/*.egg-info
+**/dist
+**/build
+**/.svelte-kit
+.pytest_cache
+
+# ---- Secrets & local env ----
+.env
+apps/server/assistant.config.json
+
+# ---- OS junk ----
+.DS_Store
+
+# ---- Agent tooling (not part of the research artifact) ----
+.agents/
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# ---- Internal docs & working notes (not uploaded) ----
+docs/
+handoff.md
+_workspace/
+
+# ---- Experiment outputs (pipeline is tracked; results are regenerated) ----
+eval/results/
+eval/_spike/
+
+# ---- Local-only scripts: figure generation, spikes, debug/dev utilities ----
+/scripts/
+
+# ---- Runtime-mutated data ----
+apps/server/ogen_data/user_graph.trig
+apps/server/survey_data/
+apps/server/ogen_data_binding/

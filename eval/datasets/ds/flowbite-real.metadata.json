@@ -1,0 +1,3481 @@
+{
+  "A": {
+    "type": "A",
+    "label": "A",
+    "comment": "Flowbite-Svelte A component.",
+    "keywords": [
+      "a"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "A",
+        "description": "Text content"
+      }
+    }
+  },
+  "Accordion": {
+    "type": "Accordion",
+    "label": "Accordion",
+    "comment": "Flowbite-Svelte Accordion component.",
+    "keywords": [
+      "accordion"
+    ],
+    "category": "Molecule",
+    "group": "accordion",
+    "propSchema": {},
+    "hasPart": [
+      "AccordionItem"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "AccordionItem",
+          "repeat": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "AccordionItem": {
+    "type": "AccordionItem",
+    "label": "Accordion Item",
+    "comment": "Flowbite-Svelte Accordion Item component.",
+    "keywords": [
+      "accordionitem"
+    ],
+    "category": "Molecule",
+    "group": "accordion",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Accordion Item",
+        "description": "Text content"
+      }
+    }
+  },
+  "Activity": {
+    "type": "Activity",
+    "label": "Activity",
+    "comment": "Flowbite-Svelte Activity component.",
+    "keywords": [
+      "activity"
+    ],
+    "category": "Molecule",
+    "group": "timeline",
+    "propSchema": {}
+  },
+  "ActivityItem": {
+    "type": "ActivityItem",
+    "label": "Activity Item",
+    "comment": "Flowbite-Svelte Activity Item component.",
+    "keywords": [
+      "activityitem"
+    ],
+    "category": "Molecule",
+    "group": "timeline",
+    "propSchema": {}
+  },
+  "AdvancedRating": {
+    "type": "AdvancedRating",
+    "label": "Advanced Rating",
+    "comment": "Flowbite-Svelte Advanced Rating component.",
+    "keywords": [
+      "advancedrating"
+    ],
+    "category": "Molecule",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "Alert": {
+    "type": "Alert",
+    "label": "Alert",
+    "comment": "Flowbite-Svelte Alert component.",
+    "keywords": [
+      "alert"
+    ],
+    "category": "Molecule",
+    "group": "alert",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Alert",
+        "description": "Text content"
+      }
+    }
+  },
+  "Android": {
+    "type": "Android",
+    "label": "Android",
+    "comment": "Flowbite-Svelte Android component.",
+    "keywords": [
+      "android"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "Avatar": {
+    "type": "Avatar",
+    "label": "Avatar",
+    "comment": "Flowbite-Svelte Avatar component.",
+    "keywords": [
+      "avatar"
+    ],
+    "category": "Atom",
+    "group": "avatar",
+    "propSchema": {}
+  },
+  "Badge": {
+    "type": "Badge",
+    "label": "Badge",
+    "comment": "Flowbite-Svelte Badge component.",
+    "keywords": [
+      "badge"
+    ],
+    "category": "Atom",
+    "group": "badge",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Badge",
+        "description": "Text content"
+      }
+    }
+  },
+  "Banner": {
+    "type": "Banner",
+    "label": "Banner",
+    "comment": "Flowbite-Svelte Banner component.",
+    "keywords": [
+      "banner"
+    ],
+    "category": "Organism",
+    "group": "banner",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Banner",
+        "description": "Text content"
+      }
+    }
+  },
+  "Blockquote": {
+    "type": "Blockquote",
+    "label": "Blockquote",
+    "comment": "Flowbite-Svelte Blockquote component.",
+    "keywords": [
+      "blockquote"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Blockquote",
+        "description": "Text content"
+      }
+    }
+  },
+  "BottomNav": {
+    "type": "BottomNav",
+    "label": "Bottom Nav",
+    "comment": "Flowbite-Svelte Bottom Nav component.",
+    "keywords": [
+      "bottomnav"
+    ],
+    "category": "Organism",
+    "group": "bottom-navigation",
+    "propSchema": {},
+    "hasPart": [
+      "BottomNavItem",
+      "BottomNavHeader"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "BottomNavItem",
+          "repeat": [
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  },
+  "BottomNavHeader": {
+    "type": "BottomNavHeader",
+    "label": "Bottom Nav Header",
+    "comment": "Flowbite-Svelte Bottom Nav Header component.",
+    "keywords": [
+      "bottomnavheader"
+    ],
+    "category": "Organism",
+    "group": "bottom-navigation",
+    "propSchema": {}
+  },
+  "BottomNavHeaderItem": {
+    "type": "BottomNavHeaderItem",
+    "label": "Bottom Nav Header Item",
+    "comment": "Flowbite-Svelte Bottom Nav Header Item component.",
+    "keywords": [
+      "bottomnavheaderitem"
+    ],
+    "category": "Organism",
+    "group": "bottom-navigation",
+    "propSchema": {}
+  },
+  "BottomNavItem": {
+    "type": "BottomNavItem",
+    "label": "Bottom Nav Item",
+    "comment": "Flowbite-Svelte Bottom Nav Item component.",
+    "keywords": [
+      "bottomnavitem"
+    ],
+    "category": "Organism",
+    "group": "bottom-navigation",
+    "propSchema": {}
+  },
+  "Breadcrumb": {
+    "type": "Breadcrumb",
+    "label": "Breadcrumb",
+    "comment": "Flowbite-Svelte Breadcrumb component.",
+    "keywords": [
+      "breadcrumb"
+    ],
+    "category": "Molecule",
+    "group": "breadcrumb",
+    "propSchema": {},
+    "hasPart": [
+      "BreadcrumbItem"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "BreadcrumbItem",
+          "repeat": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "BreadcrumbItem": {
+    "type": "BreadcrumbItem",
+    "label": "Breadcrumb Item",
+    "comment": "Flowbite-Svelte Breadcrumb Item component.",
+    "keywords": [
+      "breadcrumbitem"
+    ],
+    "category": "Molecule",
+    "group": "breadcrumb",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Breadcrumb Item",
+        "description": "Text content"
+      }
+    }
+  },
+  "BreadcrumbStepper": {
+    "type": "BreadcrumbStepper",
+    "label": "Breadcrumb Stepper",
+    "comment": "Flowbite-Svelte Breadcrumb Stepper component.",
+    "keywords": [
+      "breadcrumbstepper"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Button": {
+    "type": "Button",
+    "label": "Button",
+    "comment": "Flowbite-Svelte Button component.",
+    "keywords": [
+      "button"
+    ],
+    "category": "Atom",
+    "group": "buttons",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Button",
+        "description": "Text content"
+      }
+    }
+  },
+  "ButtonGroup": {
+    "type": "ButtonGroup",
+    "label": "Button Group",
+    "comment": "Flowbite-Svelte Button Group component.",
+    "keywords": [
+      "buttongroup"
+    ],
+    "category": "Molecule",
+    "group": "button-group",
+    "propSchema": {},
+    "hasPart": [
+      "Button",
+      "GradientButton"
+    ]
+  },
+  "ButtonToggle": {
+    "type": "ButtonToggle",
+    "label": "Button Toggle",
+    "comment": "Flowbite-Svelte Button Toggle component.",
+    "keywords": [
+      "buttontoggle"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Button Toggle",
+        "description": "Text content"
+      }
+    }
+  },
+  "ButtonToggleGroup": {
+    "type": "ButtonToggleGroup",
+    "label": "Button Toggle Group",
+    "comment": "Flowbite-Svelte Button Toggle Group component.",
+    "keywords": [
+      "buttontogglegroup"
+    ],
+    "category": "Molecule",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Card": {
+    "type": "Card",
+    "label": "Card",
+    "comment": "Flowbite-Svelte Card component.",
+    "keywords": [
+      "card"
+    ],
+    "category": "Molecule",
+    "group": "card",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Card",
+        "description": "Text content"
+      },
+      "class": {
+        "type": "string",
+        "default": "p-4",
+        "description": "Container inset (Tailwind padding)",
+        "dsControlled": true
+      }
+    }
+  },
+  "CardPlaceholder": {
+    "type": "CardPlaceholder",
+    "label": "Card Placeholder",
+    "comment": "Flowbite-Svelte Card Placeholder component.",
+    "keywords": [
+      "cardplaceholder"
+    ],
+    "category": "Molecule",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "Carousel": {
+    "type": "Carousel",
+    "label": "Carousel",
+    "comment": "Flowbite-Svelte Carousel component.",
+    "keywords": [
+      "carousel"
+    ],
+    "category": "Organism",
+    "group": "carousel",
+    "propSchema": {
+      "images": {
+        "type": "array",
+        "dsControlled": true,
+        "default": [
+          {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='100%25' height='100%25' fill='%23e5e7eb'/%3E%3C/svg%3E",
+            "alt": "Slide 1"
+          },
+          {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='100%25' height='100%25' fill='%23d1d5db'/%3E%3C/svg%3E",
+            "alt": "Slide 2"
+          },
+          {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='400'%3E%3Crect width='100%25' height='100%25' fill='%239ca3af'/%3E%3C/svg%3E",
+            "alt": "Slide 3"
+          }
+        ],
+        "description": "Carousel slides"
+      }
+    },
+    "hasPart": [
+      "Slide",
+      "Thumbnails",
+      "Controls",
+      "CarouselIndicators"
+    ]
+  },
+  "CarouselIndicators": {
+    "type": "CarouselIndicators",
+    "label": "Carousel Indicators",
+    "comment": "Flowbite-Svelte Carousel Indicators component.",
+    "keywords": [
+      "carouselindicators"
+    ],
+    "category": "Organism",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "CheckIcon": {
+    "type": "CheckIcon",
+    "label": "Check Icon",
+    "comment": "Flowbite-Svelte Check Icon component.",
+    "keywords": [
+      "checkicon"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Checkbox": {
+    "type": "Checkbox",
+    "label": "Checkbox",
+    "comment": "Flowbite-Svelte Checkbox component.",
+    "keywords": [
+      "checkbox"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "CheckboxButton": {
+    "type": "CheckboxButton",
+    "label": "Checkbox Button",
+    "comment": "Flowbite-Svelte Checkbox Button component.",
+    "keywords": [
+      "checkboxbutton"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "CheckmarkIcon": {
+    "type": "CheckmarkIcon",
+    "label": "Checkmark Icon",
+    "comment": "Flowbite-Svelte Checkmark Icon component.",
+    "keywords": [
+      "checkmarkicon"
+    ],
+    "category": "Atom",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Clipboard": {
+    "type": "Clipboard",
+    "label": "Clipboard",
+    "comment": "Flowbite-Svelte Clipboard component.",
+    "keywords": [
+      "clipboard"
+    ],
+    "category": "Molecule",
+    "group": "clipboard",
+    "propSchema": {}
+  },
+  "ClipboardManager": {
+    "type": "ClipboardManager",
+    "label": "Clipboard Manager",
+    "comment": "Flowbite-Svelte Clipboard Manager component.",
+    "keywords": [
+      "clipboardmanager"
+    ],
+    "category": "Molecule",
+    "group": "clipboard-manager",
+    "propSchema": {}
+  },
+  "CloseButton": {
+    "type": "CloseButton",
+    "label": "Close Button",
+    "comment": "Flowbite-Svelte Close Button component.",
+    "keywords": [
+      "closebutton"
+    ],
+    "category": "Atom",
+    "group": "utils",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Close Button",
+        "description": "Text content"
+      }
+    }
+  },
+  "CommandPalette": {
+    "type": "CommandPalette",
+    "label": "Command Palette",
+    "comment": "Flowbite-Svelte Command Palette component.",
+    "keywords": [
+      "commandpalette"
+    ],
+    "category": "Organism",
+    "group": "command-palette",
+    "propSchema": {}
+  },
+  "ControlButton": {
+    "type": "ControlButton",
+    "label": "Control Button",
+    "comment": "Flowbite-Svelte Control Button component.",
+    "keywords": [
+      "controlbutton"
+    ],
+    "category": "Atom",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "Controls": {
+    "type": "Controls",
+    "label": "Controls",
+    "comment": "Flowbite-Svelte Controls component.",
+    "keywords": [
+      "controls"
+    ],
+    "category": "Atom",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "CustomIcon": {
+    "type": "CustomIcon",
+    "label": "Custom Icon",
+    "comment": "Flowbite-Svelte Custom Icon component.",
+    "keywords": [
+      "customicon"
+    ],
+    "category": "Atom",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "DarkMode": {
+    "type": "DarkMode",
+    "label": "Dark Mode",
+    "comment": "Flowbite-Svelte Dark Mode component.",
+    "keywords": [
+      "darkmode"
+    ],
+    "category": "Molecule",
+    "group": "darkmode",
+    "propSchema": {}
+  },
+  "Datepicker": {
+    "type": "Datepicker",
+    "label": "Datepicker",
+    "comment": "Flowbite-Svelte Datepicker component.",
+    "keywords": [
+      "datepicker"
+    ],
+    "category": "Organism",
+    "group": "datepicker",
+    "propSchema": {}
+  },
+  "DefaultMockup": {
+    "type": "DefaultMockup",
+    "label": "Default Mockup",
+    "comment": "Flowbite-Svelte Default Mockup component.",
+    "keywords": [
+      "defaultmockup"
+    ],
+    "category": "Organism",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "DescriptionList": {
+    "type": "DescriptionList",
+    "label": "Description List",
+    "comment": "Flowbite-Svelte Description List component.",
+    "keywords": [
+      "descriptionlist"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Description List",
+        "description": "Text content"
+      }
+    }
+  },
+  "Desktop": {
+    "type": "Desktop",
+    "label": "Desktop",
+    "comment": "Flowbite-Svelte Desktop component.",
+    "keywords": [
+      "desktop"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "DetailedStepper": {
+    "type": "DetailedStepper",
+    "label": "Detailed Stepper",
+    "comment": "Flowbite-Svelte Detailed Stepper component.",
+    "keywords": [
+      "detailedstepper"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "DeviceMockup": {
+    "type": "DeviceMockup",
+    "label": "Device Mockup",
+    "comment": "Flowbite-Svelte Device Mockup component.",
+    "keywords": [
+      "devicemockup"
+    ],
+    "category": "Organism",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "Dialog": {
+    "type": "Dialog",
+    "label": "Dialog",
+    "comment": "Flowbite-Svelte Dialog component.",
+    "keywords": [
+      "dialog"
+    ],
+    "category": "Molecule",
+    "group": "dialog",
+    "propSchema": {}
+  },
+  "Divider": {
+    "type": "Divider",
+    "label": "Divider",
+    "comment": "Flowbite-Svelte Divider component.",
+    "keywords": [
+      "divider"
+    ],
+    "category": "Atom",
+    "group": "split-pane",
+    "propSchema": {}
+  },
+  "DoubleArrowIcon": {
+    "type": "DoubleArrowIcon",
+    "label": "Double Arrow Icon",
+    "comment": "Flowbite-Svelte Double Arrow Icon component.",
+    "keywords": [
+      "doublearrowicon"
+    ],
+    "category": "Atom",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Drawer": {
+    "type": "Drawer",
+    "label": "Drawer",
+    "comment": "Flowbite-Svelte Drawer component.",
+    "keywords": [
+      "drawer"
+    ],
+    "category": "Organism",
+    "group": "drawer",
+    "propSchema": {}
+  },
+  "DrawerHandle": {
+    "type": "DrawerHandle",
+    "label": "Drawer Handle",
+    "comment": "Flowbite-Svelte Drawer Handle component.",
+    "keywords": [
+      "drawerhandle"
+    ],
+    "category": "Organism",
+    "group": "drawer",
+    "propSchema": {}
+  },
+  "Drawerhead": {
+    "type": "Drawerhead",
+    "label": "Drawerhead",
+    "comment": "Flowbite-Svelte Drawerhead component.",
+    "keywords": [
+      "drawerhead"
+    ],
+    "category": "Organism",
+    "group": "drawer",
+    "propSchema": {}
+  },
+  "Dropdown": {
+    "type": "Dropdown",
+    "label": "Dropdown",
+    "comment": "Flowbite-Svelte Dropdown component.",
+    "keywords": [
+      "dropdown"
+    ],
+    "category": "Molecule",
+    "group": "dropdown",
+    "propSchema": {},
+    "hasPart": [
+      "DropdownItem",
+      "DropdownHeader",
+      "DropdownDivider",
+      "DropdownGroup"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "DropdownItem",
+          "repeat": [
+            3,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  "DropdownDivider": {
+    "type": "DropdownDivider",
+    "label": "Dropdown Divider",
+    "comment": "Flowbite-Svelte Dropdown Divider component.",
+    "keywords": [
+      "dropdowndivider"
+    ],
+    "category": "Molecule",
+    "group": "dropdown",
+    "propSchema": {}
+  },
+  "DropdownGroup": {
+    "type": "DropdownGroup",
+    "label": "Dropdown Group",
+    "comment": "Flowbite-Svelte Dropdown Group component.",
+    "keywords": [
+      "dropdowngroup"
+    ],
+    "category": "Molecule",
+    "group": "dropdown",
+    "propSchema": {}
+  },
+  "DropdownHeader": {
+    "type": "DropdownHeader",
+    "label": "Dropdown Header",
+    "comment": "Flowbite-Svelte Dropdown Header component.",
+    "keywords": [
+      "dropdownheader"
+    ],
+    "category": "Molecule",
+    "group": "dropdown",
+    "propSchema": {}
+  },
+  "DropdownItem": {
+    "type": "DropdownItem",
+    "label": "Dropdown Item",
+    "comment": "Flowbite-Svelte Dropdown Item component.",
+    "keywords": [
+      "dropdownitem"
+    ],
+    "category": "Molecule",
+    "group": "dropdown",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Dropdown Item",
+        "description": "Text content"
+      }
+    }
+  },
+  "Dropzone": {
+    "type": "Dropzone",
+    "label": "Dropzone",
+    "comment": "Flowbite-Svelte Dropzone component.",
+    "keywords": [
+      "dropzone"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Fileupload": {
+    "type": "Fileupload",
+    "label": "Fileupload",
+    "comment": "Flowbite-Svelte Fileupload component.",
+    "keywords": [
+      "fileupload"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "FloatingLabelInput": {
+    "type": "FloatingLabelInput",
+    "label": "Floating Label Input",
+    "comment": "Flowbite-Svelte Floating Label Input component.",
+    "keywords": [
+      "floatinglabelinput"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Footer": {
+    "type": "Footer",
+    "label": "Footer",
+    "comment": "Flowbite-Svelte Footer component.",
+    "keywords": [
+      "footer"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {}
+  },
+  "FooterBrand": {
+    "type": "FooterBrand",
+    "label": "Footer Brand",
+    "comment": "Flowbite-Svelte Footer Brand component.",
+    "keywords": [
+      "footerbrand"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {}
+  },
+  "FooterCopyright": {
+    "type": "FooterCopyright",
+    "label": "Footer Copyright",
+    "comment": "Flowbite-Svelte Footer Copyright component.",
+    "keywords": [
+      "footercopyright"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {}
+  },
+  "FooterIcon": {
+    "type": "FooterIcon",
+    "label": "Footer Icon",
+    "comment": "Flowbite-Svelte Footer Icon component.",
+    "keywords": [
+      "footericon"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {}
+  },
+  "FooterLink": {
+    "type": "FooterLink",
+    "label": "Footer Link",
+    "comment": "Flowbite-Svelte Footer Link component.",
+    "keywords": [
+      "footerlink"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Footer Link",
+        "description": "Text content"
+      }
+    }
+  },
+  "FooterLinkGroup": {
+    "type": "FooterLinkGroup",
+    "label": "Footer Link Group",
+    "comment": "Flowbite-Svelte Footer Link Group component.",
+    "keywords": [
+      "footerlinkgroup"
+    ],
+    "category": "Organism",
+    "group": "footer",
+    "propSchema": {}
+  },
+  "Gallery": {
+    "type": "Gallery",
+    "label": "Gallery",
+    "comment": "Flowbite-Svelte Gallery component.",
+    "keywords": [
+      "gallery"
+    ],
+    "category": "Organism",
+    "group": "gallery",
+    "propSchema": {}
+  },
+  "GradientButton": {
+    "type": "GradientButton",
+    "label": "Gradient Button",
+    "comment": "Flowbite-Svelte Gradient Button component.",
+    "keywords": [
+      "gradientbutton"
+    ],
+    "category": "Atom",
+    "group": "buttons",
+    "propSchema": {}
+  },
+  "Group": {
+    "type": "Group",
+    "label": "Group",
+    "comment": "Flowbite-Svelte Group component.",
+    "keywords": [
+      "group"
+    ],
+    "category": "Molecule",
+    "group": "timeline",
+    "propSchema": {}
+  },
+  "GroupItem": {
+    "type": "GroupItem",
+    "label": "Group Item",
+    "comment": "Flowbite-Svelte Group Item component.",
+    "keywords": [
+      "groupitem"
+    ],
+    "category": "Atom",
+    "group": "timeline",
+    "propSchema": {}
+  },
+  "Heading": {
+    "type": "Heading",
+    "label": "Heading",
+    "comment": "Flowbite-Svelte Heading component.",
+    "keywords": [
+      "heading"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Heading",
+        "description": "Text content"
+      },
+      "tag": {
+        "type": "string",
+        "enum": [
+          "h1",
+          "h2",
+          "h3",
+          "h4",
+          "h5",
+          "h6"
+        ],
+        "default": "h2",
+        "description": "Heading level",
+        "dsControlled": true
+      }
+    }
+  },
+  "Heart": {
+    "type": "Heart",
+    "label": "Heart",
+    "comment": "Flowbite-Svelte Heart component.",
+    "keywords": [
+      "heart"
+    ],
+    "category": "Atom",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "Helper": {
+    "type": "Helper",
+    "label": "Helper",
+    "comment": "Flowbite-Svelte Helper component.",
+    "keywords": [
+      "helper"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Helper",
+        "description": "Text content"
+      }
+    }
+  },
+  "Hr": {
+    "type": "Hr",
+    "label": "Hr",
+    "comment": "Flowbite-Svelte Hr component.",
+    "keywords": [
+      "hr"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Hr",
+        "description": "Text content"
+      }
+    }
+  },
+  "ImagePlaceholder": {
+    "type": "ImagePlaceholder",
+    "label": "Image Placeholder",
+    "comment": "Flowbite-Svelte Image Placeholder component.",
+    "keywords": [
+      "imageplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "Img": {
+    "type": "Img",
+    "label": "Img",
+    "comment": "Flowbite-Svelte Img component.",
+    "keywords": [
+      "img"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "Indicator": {
+    "type": "Indicator",
+    "label": "Indicator",
+    "comment": "Flowbite-Svelte Indicator component.",
+    "keywords": [
+      "indicator"
+    ],
+    "category": "Molecule",
+    "group": "indicator",
+    "propSchema": {}
+  },
+  "Input": {
+    "type": "Input",
+    "label": "Input",
+    "comment": "Flowbite-Svelte Input component.",
+    "keywords": [
+      "input"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "InputAddon": {
+    "type": "InputAddon",
+    "label": "Input Addon",
+    "comment": "Flowbite-Svelte Input Addon component.",
+    "keywords": [
+      "inputaddon"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Ios": {
+    "type": "Ios",
+    "label": "Ios",
+    "comment": "Flowbite-Svelte Ios component.",
+    "keywords": [
+      "ios"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "KanbanBoard": {
+    "type": "KanbanBoard",
+    "label": "Kanban Board",
+    "comment": "Flowbite-Svelte Kanban Board component.",
+    "keywords": [
+      "kanbanboard"
+    ],
+    "category": "Atom",
+    "group": "kanban",
+    "propSchema": {}
+  },
+  "KanbanCard": {
+    "type": "KanbanCard",
+    "label": "Kanban Card",
+    "comment": "Flowbite-Svelte Kanban Card component.",
+    "keywords": [
+      "kanbancard"
+    ],
+    "category": "Molecule",
+    "group": "kanban",
+    "propSchema": {}
+  },
+  "Kbd": {
+    "type": "Kbd",
+    "label": "Kbd",
+    "comment": "Flowbite-Svelte Kbd component.",
+    "keywords": [
+      "kbd"
+    ],
+    "category": "Atom",
+    "group": "kbd",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Kbd",
+        "description": "Text content"
+      }
+    }
+  },
+  "Label": {
+    "type": "Label",
+    "label": "Label",
+    "comment": "Flowbite-Svelte Label component.",
+    "keywords": [
+      "label"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Label",
+        "description": "Text content"
+      }
+    }
+  },
+  "Laptop": {
+    "type": "Laptop",
+    "label": "Laptop",
+    "comment": "Flowbite-Svelte Laptop component.",
+    "keywords": [
+      "laptop"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "Layout": {
+    "type": "Layout",
+    "label": "Layout",
+    "comment": "Flowbite-Svelte Layout component.",
+    "keywords": [
+      "layout"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "Li": {
+    "type": "Li",
+    "label": "Li",
+    "comment": "Flowbite-Svelte Li component.",
+    "keywords": [
+      "li"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "List": {
+    "type": "List",
+    "label": "List",
+    "comment": "Flowbite-Svelte List component.",
+    "keywords": [
+      "list"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "ListPlaceholder": {
+    "type": "ListPlaceholder",
+    "label": "List Placeholder",
+    "comment": "Flowbite-Svelte List Placeholder component.",
+    "keywords": [
+      "listplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "Listgroup": {
+    "type": "Listgroup",
+    "label": "Listgroup",
+    "comment": "Flowbite-Svelte Listgroup component.",
+    "keywords": [
+      "listgroup"
+    ],
+    "category": "Molecule",
+    "group": "list-group",
+    "propSchema": {},
+    "hasPart": [
+      "ListgroupItem"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "ListgroupItem",
+          "repeat": [
+            3,
+            6
+          ]
+        }
+      ]
+    }
+  },
+  "ListgroupItem": {
+    "type": "ListgroupItem",
+    "label": "Listgroup Item",
+    "comment": "Flowbite-Svelte Listgroup Item component.",
+    "keywords": [
+      "listgroupitem"
+    ],
+    "category": "Molecule",
+    "group": "list-group",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Listgroup Item",
+        "description": "Text content"
+      }
+    }
+  },
+  "Mark": {
+    "type": "Mark",
+    "label": "Mark",
+    "comment": "Flowbite-Svelte Mark component.",
+    "keywords": [
+      "mark"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Mark",
+        "description": "Text content"
+      }
+    }
+  },
+  "MegaMenu": {
+    "type": "MegaMenu",
+    "label": "Mega Menu",
+    "comment": "Flowbite-Svelte Mega Menu component.",
+    "keywords": [
+      "megamenu"
+    ],
+    "category": "Organism",
+    "group": "mega-menu",
+    "propSchema": {}
+  },
+  "Modal": {
+    "type": "Modal",
+    "label": "Modal",
+    "comment": "Flowbite-Svelte Modal component.",
+    "keywords": [
+      "modal"
+    ],
+    "category": "Organism",
+    "group": "modal",
+    "propSchema": {}
+  },
+  "MultiSelect": {
+    "type": "MultiSelect",
+    "label": "Multi Select",
+    "comment": "Flowbite-Svelte Multi Select component.",
+    "keywords": [
+      "multiselect"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "NavBrand": {
+    "type": "NavBrand",
+    "label": "Nav Brand",
+    "comment": "Flowbite-Svelte Nav Brand component.",
+    "keywords": [
+      "navbrand"
+    ],
+    "category": "Atom",
+    "group": "navbar",
+    "propSchema": {}
+  },
+  "NavContainer": {
+    "type": "NavContainer",
+    "label": "Nav Container",
+    "comment": "Flowbite-Svelte Nav Container component.",
+    "keywords": [
+      "navcontainer"
+    ],
+    "category": "Atom",
+    "group": "navbar",
+    "propSchema": {}
+  },
+  "NavHamburger": {
+    "type": "NavHamburger",
+    "label": "Nav Hamburger",
+    "comment": "Flowbite-Svelte Nav Hamburger component.",
+    "keywords": [
+      "navhamburger"
+    ],
+    "category": "Atom",
+    "group": "navbar",
+    "propSchema": {}
+  },
+  "NavLi": {
+    "type": "NavLi",
+    "label": "Nav Li",
+    "comment": "Flowbite-Svelte Nav Li component.",
+    "keywords": [
+      "navli"
+    ],
+    "category": "Atom",
+    "group": "navbar",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Nav Li",
+        "description": "Text content"
+      }
+    }
+  },
+  "NavUl": {
+    "type": "NavUl",
+    "label": "Nav Ul",
+    "comment": "Flowbite-Svelte Nav Ul component.",
+    "keywords": [
+      "navul"
+    ],
+    "category": "Atom",
+    "group": "navbar",
+    "propSchema": {}
+  },
+  "Navbar": {
+    "type": "Navbar",
+    "label": "Navbar",
+    "comment": "Flowbite-Svelte Navbar component.",
+    "keywords": [
+      "navbar"
+    ],
+    "category": "Organism",
+    "group": "navbar",
+    "propSchema": {},
+    "hasPart": [
+      "NavLi",
+      "NavUl",
+      "NavBrand",
+      "NavHamburger"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "NavUl",
+          "children": [
+            {
+              "part": "NavLi",
+              "repeat": [
+                3,
+                5
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "P": {
+    "type": "P",
+    "label": "P",
+    "comment": "Flowbite-Svelte P component.",
+    "keywords": [
+      "p"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "P",
+        "description": "Text content"
+      }
+    }
+  },
+  "Pagination": {
+    "type": "Pagination",
+    "label": "Pagination",
+    "comment": "Flowbite-Svelte Pagination component.",
+    "keywords": [
+      "pagination"
+    ],
+    "category": "Molecule",
+    "group": "pagination",
+    "propSchema": {
+      "pages": {
+        "type": "array",
+        "dsControlled": true,
+        "default": [
+          {
+            "name": "1",
+            "href": "#page-1"
+          },
+          {
+            "name": "2",
+            "href": "#page-2"
+          },
+          {
+            "name": "3",
+            "href": "#page-3"
+          }
+        ],
+        "description": "Page items"
+      }
+    }
+  },
+  "PaginationButton": {
+    "type": "PaginationButton",
+    "label": "Pagination Button",
+    "comment": "Flowbite-Svelte Pagination Button component.",
+    "keywords": [
+      "paginationbutton"
+    ],
+    "category": "Molecule",
+    "group": "pagination",
+    "propSchema": {}
+  },
+  "PaginationItem": {
+    "type": "PaginationItem",
+    "label": "Pagination Item",
+    "comment": "Flowbite-Svelte Pagination Item component.",
+    "keywords": [
+      "paginationitem"
+    ],
+    "category": "Molecule",
+    "group": "pagination",
+    "propSchema": {}
+  },
+  "PaginationNav": {
+    "type": "PaginationNav",
+    "label": "Pagination Nav",
+    "comment": "Flowbite-Svelte Pagination Nav component.",
+    "keywords": [
+      "paginationnav"
+    ],
+    "category": "Molecule",
+    "group": "pagination",
+    "propSchema": {}
+  },
+  "Pane": {
+    "type": "Pane",
+    "label": "Pane",
+    "comment": "Flowbite-Svelte Pane component.",
+    "keywords": [
+      "pane"
+    ],
+    "category": "Atom",
+    "group": "split-pane",
+    "propSchema": {}
+  },
+  "PhoneInput": {
+    "type": "PhoneInput",
+    "label": "Phone Input",
+    "comment": "Flowbite-Svelte Phone Input component.",
+    "keywords": [
+      "phoneinput"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Popover": {
+    "type": "Popover",
+    "label": "Popover",
+    "comment": "Flowbite-Svelte Popover component.",
+    "keywords": [
+      "popover"
+    ],
+    "category": "Molecule",
+    "group": "popover",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Popover",
+        "description": "Text content"
+      }
+    }
+  },
+  "Popper": {
+    "type": "Popper",
+    "label": "Popper",
+    "comment": "Flowbite-Svelte Popper component.",
+    "keywords": [
+      "popper"
+    ],
+    "category": "Atom",
+    "group": "utils",
+    "propSchema": {}
+  },
+  "ProfileCardIcon": {
+    "type": "ProfileCardIcon",
+    "label": "Profile Card Icon",
+    "comment": "Flowbite-Svelte Profile Card Icon component.",
+    "keywords": [
+      "profilecardicon"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "ProgressStepper": {
+    "type": "ProgressStepper",
+    "label": "Progress Stepper",
+    "comment": "Flowbite-Svelte Progress Stepper component.",
+    "keywords": [
+      "progressstepper"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Progressbar": {
+    "type": "Progressbar",
+    "label": "Progressbar",
+    "comment": "Flowbite-Svelte Progressbar component.",
+    "keywords": [
+      "progressbar"
+    ],
+    "category": "Atom",
+    "group": "progress",
+    "propSchema": {}
+  },
+  "Progressradial": {
+    "type": "Progressradial",
+    "label": "Progressradial",
+    "comment": "Flowbite-Svelte Progressradial component.",
+    "keywords": [
+      "progressradial"
+    ],
+    "category": "Atom",
+    "group": "progress",
+    "propSchema": {}
+  },
+  "Radio": {
+    "type": "Radio",
+    "label": "Radio",
+    "comment": "Flowbite-Svelte Radio component.",
+    "keywords": [
+      "radio"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "RadioButton": {
+    "type": "RadioButton",
+    "label": "Radio Button",
+    "comment": "Flowbite-Svelte Radio Button component.",
+    "keywords": [
+      "radiobutton"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Range": {
+    "type": "Range",
+    "label": "Range",
+    "comment": "Flowbite-Svelte Range component.",
+    "keywords": [
+      "range"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Rating": {
+    "type": "Rating",
+    "label": "Rating",
+    "comment": "Flowbite-Svelte Rating component.",
+    "keywords": [
+      "rating"
+    ],
+    "category": "Molecule",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "RatingComment": {
+    "type": "RatingComment",
+    "label": "Rating Comment",
+    "comment": "Flowbite-Svelte Rating Comment component.",
+    "keywords": [
+      "ratingcomment"
+    ],
+    "category": "Molecule",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "Review": {
+    "type": "Review",
+    "label": "Review",
+    "comment": "Flowbite-Svelte Review component.",
+    "keywords": [
+      "review"
+    ],
+    "category": "Atom",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "ScoreRating": {
+    "type": "ScoreRating",
+    "label": "Score Rating",
+    "comment": "Flowbite-Svelte Score Rating component.",
+    "keywords": [
+      "scorerating"
+    ],
+    "category": "Molecule",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "ScrollSpy": {
+    "type": "ScrollSpy",
+    "label": "Scroll Spy",
+    "comment": "Flowbite-Svelte Scroll Spy component.",
+    "keywords": [
+      "scrollspy"
+    ],
+    "category": "Organism",
+    "group": "scroll-spy",
+    "propSchema": {}
+  },
+  "Search": {
+    "type": "Search",
+    "label": "Search",
+    "comment": "Flowbite-Svelte Search component.",
+    "keywords": [
+      "search"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Secondary": {
+    "type": "Secondary",
+    "label": "Secondary",
+    "comment": "Flowbite-Svelte Secondary component.",
+    "keywords": [
+      "secondary"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "Select": {
+    "type": "Select",
+    "label": "Select",
+    "comment": "Flowbite-Svelte Select component.",
+    "keywords": [
+      "select"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Sidebar": {
+    "type": "Sidebar",
+    "label": "Sidebar",
+    "comment": "Flowbite-Svelte Sidebar component.",
+    "keywords": [
+      "sidebar"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {
+      "position": {
+        "type": "string",
+        "enum": [
+          "static",
+          "fixed",
+          "absolute"
+        ],
+        "default": "static",
+        "dsControlled": true
+      },
+      "alwaysOpen": {
+        "type": "boolean",
+        "default": true,
+        "dsControlled": true
+      },
+      "disableBreakpoints": {
+        "type": "boolean",
+        "default": true,
+        "dsControlled": true
+      }
+    },
+    "hasPart": [
+      "SidebarGroup",
+      "SidebarItem",
+      "SidebarDropdownWrapper"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "type": "SidebarGroup",
+          "children": [
+            {
+              "part": "SidebarItem",
+              "repeat": [
+                3,
+                6
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SidebarBrand": {
+    "type": "SidebarBrand",
+    "label": "Sidebar Brand",
+    "comment": "Flowbite-Svelte Sidebar Brand component.",
+    "keywords": [
+      "sidebarbrand"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarButton": {
+    "type": "SidebarButton",
+    "label": "Sidebar Button",
+    "comment": "Flowbite-Svelte Sidebar Button component.",
+    "keywords": [
+      "sidebarbutton"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarCta": {
+    "type": "SidebarCta",
+    "label": "Sidebar Cta",
+    "comment": "Flowbite-Svelte Sidebar Cta component.",
+    "keywords": [
+      "sidebarcta"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarDropdownItem": {
+    "type": "SidebarDropdownItem",
+    "label": "Sidebar Dropdown Item",
+    "comment": "Flowbite-Svelte Sidebar Dropdown Item component.",
+    "keywords": [
+      "sidebardropdownitem"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarDropdownWrapper": {
+    "type": "SidebarDropdownWrapper",
+    "label": "Sidebar Dropdown Wrapper",
+    "comment": "Flowbite-Svelte Sidebar Dropdown Wrapper component.",
+    "keywords": [
+      "sidebardropdownwrapper"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarGroup": {
+    "type": "SidebarGroup",
+    "label": "Sidebar Group",
+    "comment": "Flowbite-Svelte Sidebar Group component.",
+    "keywords": [
+      "sidebargroup"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "SidebarItem": {
+    "type": "SidebarItem",
+    "label": "Sidebar Item",
+    "comment": "Flowbite-Svelte Sidebar Item component.",
+    "keywords": [
+      "sidebaritem"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {
+      "label": {
+        "type": "string",
+        "default": "Menu item",
+        "description": "Nav item label"
+      }
+    }
+  },
+  "SidebarWrapper": {
+    "type": "SidebarWrapper",
+    "label": "Sidebar Wrapper",
+    "comment": "Flowbite-Svelte Sidebar Wrapper component.",
+    "keywords": [
+      "sidebarwrapper"
+    ],
+    "category": "Organism",
+    "group": "sidebar",
+    "propSchema": {}
+  },
+  "Skeleton": {
+    "type": "Skeleton",
+    "label": "Skeleton",
+    "comment": "Flowbite-Svelte Skeleton component.",
+    "keywords": [
+      "skeleton"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "Slide": {
+    "type": "Slide",
+    "label": "Slide",
+    "comment": "Flowbite-Svelte Slide component.",
+    "keywords": [
+      "slide"
+    ],
+    "category": "Atom",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "Smartwatch": {
+    "type": "Smartwatch",
+    "label": "Smartwatch",
+    "comment": "Flowbite-Svelte Smartwatch component.",
+    "keywords": [
+      "smartwatch"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "Span": {
+    "type": "Span",
+    "label": "Span",
+    "comment": "Flowbite-Svelte Span component.",
+    "keywords": [
+      "span"
+    ],
+    "category": "Atom",
+    "group": "typography",
+    "propSchema": {}
+  },
+  "SpeedDial": {
+    "type": "SpeedDial",
+    "label": "Speed Dial",
+    "comment": "Flowbite-Svelte Speed Dial component.",
+    "keywords": [
+      "speeddial"
+    ],
+    "category": "Molecule",
+    "group": "speed-dial",
+    "propSchema": {}
+  },
+  "SpeedDialButton": {
+    "type": "SpeedDialButton",
+    "label": "Speed Dial Button",
+    "comment": "Flowbite-Svelte Speed Dial Button component.",
+    "keywords": [
+      "speeddialbutton"
+    ],
+    "category": "Molecule",
+    "group": "speed-dial",
+    "propSchema": {}
+  },
+  "SpeedDialTrigger": {
+    "type": "SpeedDialTrigger",
+    "label": "Speed Dial Trigger",
+    "comment": "Flowbite-Svelte Speed Dial Trigger component.",
+    "keywords": [
+      "speeddialtrigger"
+    ],
+    "category": "Molecule",
+    "group": "speed-dial",
+    "propSchema": {}
+  },
+  "Spinner": {
+    "type": "Spinner",
+    "label": "Spinner",
+    "comment": "Flowbite-Svelte Spinner component.",
+    "keywords": [
+      "spinner"
+    ],
+    "category": "Atom",
+    "group": "spinner",
+    "propSchema": {}
+  },
+  "SplitPane": {
+    "type": "SplitPane",
+    "label": "Split Pane",
+    "comment": "Flowbite-Svelte Split Pane component.",
+    "keywords": [
+      "splitpane"
+    ],
+    "category": "Atom",
+    "group": "split-pane",
+    "propSchema": {}
+  },
+  "Star": {
+    "type": "Star",
+    "label": "Star",
+    "comment": "Flowbite-Svelte Star component.",
+    "keywords": [
+      "star"
+    ],
+    "category": "Atom",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "StepIndicator": {
+    "type": "StepIndicator",
+    "label": "Step Indicator",
+    "comment": "Flowbite-Svelte Step Indicator component.",
+    "keywords": [
+      "stepindicator"
+    ],
+    "category": "Molecule",
+    "group": "step-indicator",
+    "propSchema": {}
+  },
+  "Stepper": {
+    "type": "Stepper",
+    "label": "Stepper",
+    "comment": "Flowbite-Svelte Stepper component.",
+    "keywords": [
+      "stepper"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "TabItem": {
+    "type": "TabItem",
+    "label": "Tab Item",
+    "comment": "Flowbite-Svelte Tab Item component.",
+    "keywords": [
+      "tabitem"
+    ],
+    "category": "Atom",
+    "group": "tabs",
+    "propSchema": {
+      "title": {
+        "type": "string",
+        "default": "Tab",
+        "description": "Tab title"
+      }
+    }
+  },
+  "Table": {
+    "type": "Table",
+    "label": "Table",
+    "comment": "Flowbite-Svelte Table component.",
+    "keywords": [
+      "table"
+    ],
+    "category": "Organism",
+    "group": "table",
+    "propSchema": {},
+    "hasPart": [
+      "TableHead",
+      "TableHeadCell",
+      "TableBody",
+      "TableBodyRow",
+      "TableBodyCell"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "type": "TableHead",
+          "children": [
+            {
+              "part": "TableHeadCell",
+              "repeat": [
+                4,
+                4
+              ],
+              "purpose": "table column header — a short data field name, column"
+            }
+          ]
+        },
+        {
+          "type": "TableBody",
+          "children": [
+            {
+              "part": "TableBodyRow",
+              "repeat": [
+                4,
+                6
+              ],
+              "children": [
+                {
+                  "part": "TableBodyCell",
+                  "repeat": [
+                    4,
+                    4
+                  ],
+                  "purpose": "table cell value under column"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "TableBody": {
+    "type": "TableBody",
+    "label": "Table Body",
+    "comment": "Flowbite-Svelte Table Body component.",
+    "keywords": [
+      "tablebody"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {}
+  },
+  "TableBodyCell": {
+    "type": "TableBodyCell",
+    "label": "Table Body Cell",
+    "comment": "Flowbite-Svelte Table Body Cell component.",
+    "keywords": [
+      "tablebodycell"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Table Body Cell",
+        "description": "Text content"
+      }
+    }
+  },
+  "TableBodyRow": {
+    "type": "TableBodyRow",
+    "label": "Table Body Row",
+    "comment": "Flowbite-Svelte Table Body Row component.",
+    "keywords": [
+      "tablebodyrow"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {}
+  },
+  "TableHead": {
+    "type": "TableHead",
+    "label": "Table Head",
+    "comment": "Flowbite-Svelte Table Head component.",
+    "keywords": [
+      "tablehead"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {}
+  },
+  "TableHeadCell": {
+    "type": "TableHeadCell",
+    "label": "Table Head Cell",
+    "comment": "Flowbite-Svelte Table Head Cell component.",
+    "keywords": [
+      "tableheadcell"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Table Head Cell",
+        "description": "Text content"
+      }
+    }
+  },
+  "TableSearch": {
+    "type": "TableSearch",
+    "label": "Table Search",
+    "comment": "Flowbite-Svelte Table Search component.",
+    "keywords": [
+      "tablesearch"
+    ],
+    "category": "Atom",
+    "group": "table",
+    "propSchema": {}
+  },
+  "Tablet": {
+    "type": "Tablet",
+    "label": "Tablet",
+    "comment": "Flowbite-Svelte Tablet component.",
+    "keywords": [
+      "tablet"
+    ],
+    "category": "Atom",
+    "group": "device-mockups",
+    "propSchema": {}
+  },
+  "Tabs": {
+    "type": "Tabs",
+    "label": "Tabs",
+    "comment": "Flowbite-Svelte Tabs component.",
+    "keywords": [
+      "tabs"
+    ],
+    "category": "Molecule",
+    "group": "tabs",
+    "propSchema": {},
+    "hasPart": [
+      "TabItem"
+    ],
+    "itemTemplate": {
+      "children": [
+        {
+          "part": "TabItem",
+          "repeat": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "Tags": {
+    "type": "Tags",
+    "label": "Tags",
+    "comment": "Flowbite-Svelte Tags component.",
+    "keywords": [
+      "tags"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "TestimonialPlaceholder": {
+    "type": "TestimonialPlaceholder",
+    "label": "Testimonial Placeholder",
+    "comment": "Flowbite-Svelte Testimonial Placeholder component.",
+    "keywords": [
+      "testimonialplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "TextPlaceholder": {
+    "type": "TextPlaceholder",
+    "label": "Text Placeholder",
+    "comment": "Flowbite-Svelte Text Placeholder component.",
+    "keywords": [
+      "textplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "Textarea": {
+    "type": "Textarea",
+    "label": "Textarea",
+    "comment": "Flowbite-Svelte Textarea component.",
+    "keywords": [
+      "textarea"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "ThemeProvider": {
+    "type": "ThemeProvider",
+    "label": "Theme Provider",
+    "comment": "Flowbite-Svelte Theme Provider component.",
+    "keywords": [
+      "themeprovider"
+    ],
+    "category": "Atom",
+    "group": "theme",
+    "propSchema": {}
+  },
+  "Thumbnail": {
+    "type": "Thumbnail",
+    "label": "Thumbnail",
+    "comment": "Flowbite-Svelte Thumbnail component.",
+    "keywords": [
+      "thumbnail"
+    ],
+    "category": "Atom",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "Thumbnails": {
+    "type": "Thumbnails",
+    "label": "Thumbnails",
+    "comment": "Flowbite-Svelte Thumbnails component.",
+    "keywords": [
+      "thumbnails"
+    ],
+    "category": "Atom",
+    "group": "carousel",
+    "propSchema": {}
+  },
+  "Thumbup": {
+    "type": "Thumbup",
+    "label": "Thumbup",
+    "comment": "Flowbite-Svelte Thumbup component.",
+    "keywords": [
+      "thumbup"
+    ],
+    "category": "Atom",
+    "group": "rating",
+    "propSchema": {}
+  },
+  "Timeline": {
+    "type": "Timeline",
+    "label": "Timeline",
+    "comment": "Flowbite-Svelte Timeline component.",
+    "keywords": [
+      "timeline"
+    ],
+    "category": "Organism",
+    "group": "timeline",
+    "propSchema": {}
+  },
+  "TimelineItem": {
+    "type": "TimelineItem",
+    "label": "Timeline Item",
+    "comment": "Flowbite-Svelte Timeline Item component.",
+    "keywords": [
+      "timelineitem"
+    ],
+    "category": "Organism",
+    "group": "timeline",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Timeline Item",
+        "description": "Text content"
+      }
+    }
+  },
+  "TimelineStepper": {
+    "type": "TimelineStepper",
+    "label": "Timeline Stepper",
+    "comment": "Flowbite-Svelte Timeline Stepper component.",
+    "keywords": [
+      "timelinestepper"
+    ],
+    "category": "Organism",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Timepicker": {
+    "type": "Timepicker",
+    "label": "Timepicker",
+    "comment": "Flowbite-Svelte Timepicker component.",
+    "keywords": [
+      "timepicker"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Toast": {
+    "type": "Toast",
+    "label": "Toast",
+    "comment": "Flowbite-Svelte Toast component.",
+    "keywords": [
+      "toast"
+    ],
+    "category": "Molecule",
+    "group": "toast",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Toast",
+        "description": "Text content"
+      }
+    }
+  },
+  "ToastContainer": {
+    "type": "ToastContainer",
+    "label": "Toast Container",
+    "comment": "Flowbite-Svelte Toast Container component.",
+    "keywords": [
+      "toastcontainer"
+    ],
+    "category": "Molecule",
+    "group": "toast",
+    "propSchema": {}
+  },
+  "Toggle": {
+    "type": "Toggle",
+    "label": "Toggle",
+    "comment": "Flowbite-Svelte Toggle component.",
+    "keywords": [
+      "toggle"
+    ],
+    "category": "Atom",
+    "group": "forms",
+    "propSchema": {}
+  },
+  "Toolbar": {
+    "type": "Toolbar",
+    "label": "Toolbar",
+    "comment": "Flowbite-Svelte Toolbar component.",
+    "keywords": [
+      "toolbar"
+    ],
+    "category": "Organism",
+    "group": "toolbar",
+    "propSchema": {}
+  },
+  "ToolbarButton": {
+    "type": "ToolbarButton",
+    "label": "Toolbar Button",
+    "comment": "Flowbite-Svelte Toolbar Button component.",
+    "keywords": [
+      "toolbarbutton"
+    ],
+    "category": "Organism",
+    "group": "toolbar",
+    "propSchema": {}
+  },
+  "ToolbarGroup": {
+    "type": "ToolbarGroup",
+    "label": "Toolbar Group",
+    "comment": "Flowbite-Svelte Toolbar Group component.",
+    "keywords": [
+      "toolbargroup"
+    ],
+    "category": "Organism",
+    "group": "toolbar",
+    "propSchema": {}
+  },
+  "Tooltip": {
+    "type": "Tooltip",
+    "label": "Tooltip",
+    "comment": "Flowbite-Svelte Tooltip component.",
+    "keywords": [
+      "tooltip"
+    ],
+    "category": "Molecule",
+    "group": "tooltip",
+    "propSchema": {
+      "text": {
+        "type": "string",
+        "default": "Tooltip",
+        "description": "Text content"
+      }
+    }
+  },
+  "Tour": {
+    "type": "Tour",
+    "label": "Tour",
+    "comment": "Flowbite-Svelte Tour component.",
+    "keywords": [
+      "tour"
+    ],
+    "category": "Atom",
+    "group": "tour",
+    "propSchema": {}
+  },
+  "VerticalStepper": {
+    "type": "VerticalStepper",
+    "label": "Vertical Stepper",
+    "comment": "Flowbite-Svelte Vertical Stepper component.",
+    "keywords": [
+      "verticalstepper"
+    ],
+    "category": "Molecule",
+    "group": "stepper",
+    "propSchema": {}
+  },
+  "Video": {
+    "type": "Video",
+    "label": "Video",
+    "comment": "Flowbite-Svelte Video component.",
+    "keywords": [
+      "video"
+    ],
+    "category": "Atom",
+    "group": "video",
+    "propSchema": {}
+  },
+  "VideoPlaceholder": {
+    "type": "VideoPlaceholder",
+    "label": "Video Placeholder",
+    "comment": "Flowbite-Svelte Video Placeholder component.",
+    "keywords": [
+      "videoplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "VirtualList": {
+    "type": "VirtualList",
+    "label": "Virtual List",
+    "comment": "Flowbite-Svelte Virtual List component.",
+    "keywords": [
+      "virtuallist"
+    ],
+    "category": "Atom",
+    "group": "virtuallist",
+    "propSchema": {}
+  },
+  "VirtualMasonry": {
+    "type": "VirtualMasonry",
+    "label": "Virtual Masonry",
+    "comment": "Flowbite-Svelte Virtual Masonry component.",
+    "keywords": [
+      "virtualmasonry"
+    ],
+    "category": "Atom",
+    "group": "virtual-masonry",
+    "propSchema": {}
+  },
+  "WidgetPlaceholder": {
+    "type": "WidgetPlaceholder",
+    "label": "Widget Placeholder",
+    "comment": "Flowbite-Svelte Widget Placeholder component.",
+    "keywords": [
+      "widgetplaceholder"
+    ],
+    "category": "Atom",
+    "group": "skeleton",
+    "propSchema": {}
+  },
+  "LoginForm": {
+    "type": "LoginForm",
+    "label": "Login Form",
+    "comment": "Application screen: Login Form. Composed from Label, Input, Button, Heading.",
+    "keywords": [
+      "loginform",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Label",
+      "Input",
+      "Button",
+      "Heading"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 3
+      },
+      "children": [
+        "Heading",
+        {
+          "part": "Input",
+          "repeat": [
+            2,
+            2
+          ]
+        },
+        "Button"
+      ]
+    }
+  },
+  "SignupForm": {
+    "type": "SignupForm",
+    "label": "Signup Form",
+    "comment": "Application screen: Signup Form. Composed from Label, Input, Checkbox, Helper, Button.",
+    "keywords": [
+      "signupform",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Label",
+      "Input",
+      "Checkbox",
+      "Helper",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 3
+      },
+      "children": [
+        "Label",
+        {
+          "part": "Input",
+          "repeat": [
+            2,
+            3
+          ]
+        },
+        "Helper",
+        "Checkbox",
+        "Button"
+      ]
+    }
+  },
+  "ContactForm": {
+    "type": "ContactForm",
+    "label": "Contact Form",
+    "comment": "Application screen: Contact Form. Composed from Label, Input, Textarea, Button, Heading.",
+    "keywords": [
+      "contactform",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Label",
+      "Input",
+      "Textarea",
+      "Button",
+      "Heading"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 3
+      },
+      "children": [
+        "Heading",
+        {
+          "part": "Input",
+          "repeat": [
+            2,
+            2
+          ]
+        },
+        "Textarea",
+        "Button"
+      ]
+    }
+  },
+  "SettingsPage": {
+    "type": "SettingsPage",
+    "label": "Settings Page",
+    "comment": "Application screen: Settings Page. Composed from Breadcrumb, Heading, Input, Toggle, Select, Button.",
+    "keywords": [
+      "settingspage",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Breadcrumb",
+      "Heading",
+      "Input",
+      "Toggle",
+      "Select",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Breadcrumb",
+        "Heading",
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "column",
+            "gap": 3
+          },
+          "children": [
+            {
+              "part": "Input",
+              "repeat": [
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 6,
+            "align": "center"
+          },
+          "children": [
+            "Toggle",
+            "Select"
+          ]
+        },
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 2
+          },
+          "children": [
+            "Button"
+          ]
+        }
+      ]
+    }
+  },
+  "AdminDashboard": {
+    "type": "AdminDashboard",
+    "label": "Admin Dashboard",
+    "comment": "Application screen: Admin Dashboard. Composed from Sidebar, Heading, Card, Table, Pagination, Tabs, Search.",
+    "keywords": [
+      "admindashboard",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Sidebar",
+      "Heading",
+      "Card",
+      "Table",
+      "Pagination",
+      "Tabs",
+      "Search"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "row",
+        "gap": 6
+      },
+      "children": [
+        {
+          "type": "Region",
+          "props": {
+            "area": "sidebar",
+            "width": "15rem"
+          },
+          "children": [
+            "Sidebar"
+          ]
+        },
+        {
+          "type": "Region",
+          "props": {
+            "area": "main",
+            "gap": 6,
+            "padding": 2
+          },
+          "children": [
+            {
+              "type": "Stack",
+              "props": {
+                "direction": "row",
+                "gap": 6,
+                "align": "center"
+              },
+              "children": [
+                "Heading",
+                {
+                  "type": "Region",
+                  "props": {
+                    "area": "aside",
+                    "width": "20rem"
+                  },
+                  "children": [
+                    "Search"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Grid",
+              "props": {
+                "cols": 3,
+                "gap": 4
+              },
+              "children": [
+                {
+                  "part": "Card",
+                  "repeat": [
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            "Tabs",
+            "Table",
+            "Pagination"
+          ]
+        }
+      ]
+    }
+  },
+  "CheckoutPage": {
+    "type": "CheckoutPage",
+    "label": "Checkout Page",
+    "comment": "Application screen: Checkout Page. Composed from Heading, Input, Select, Card, Button.",
+    "keywords": [
+      "checkoutpage",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Input",
+      "Select",
+      "Card",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 6
+          },
+          "children": [
+            {
+              "type": "Region",
+              "props": {
+                "area": "main"
+              },
+              "children": [
+                {
+                  "part": "Input",
+                  "repeat": [
+                    2,
+                    4
+                  ]
+                },
+                "Select"
+              ]
+            },
+            {
+              "type": "Region",
+              "props": {
+                "area": "aside",
+                "width": "18rem"
+              },
+              "children": [
+                "Card",
+                "Button"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "DataExplorer": {
+    "type": "DataExplorer",
+    "label": "Data Explorer",
+    "comment": "Application screen: Data Explorer. Composed from Search, Select, Table, Pagination.",
+    "keywords": [
+      "dataexplorer",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Search",
+      "Select",
+      "Table",
+      "Pagination"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 3,
+            "align": "center"
+          },
+          "children": [
+            "Search",
+            {
+              "part": "Select",
+              "repeat": [
+                1,
+                2
+              ]
+            }
+          ]
+        },
+        "Table",
+        "Pagination"
+      ]
+    }
+  },
+  "ProductDetail": {
+    "type": "ProductDetail",
+    "label": "Product Detail",
+    "comment": "Application screen: Product Detail. Composed from Carousel, Heading, Badge, Rating, Input, Button, Tabs.",
+    "keywords": [
+      "productdetail",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Carousel",
+      "Heading",
+      "Badge",
+      "Rating",
+      "Input",
+      "Button",
+      "Tabs"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 6
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 6
+          },
+          "children": [
+            {
+              "type": "Region",
+              "props": {
+                "area": "main"
+              },
+              "children": [
+                "Carousel"
+              ]
+            },
+            {
+              "type": "Region",
+              "props": {
+                "area": "aside",
+                "width": "22rem"
+              },
+              "children": [
+                {
+                  "type": "Stack",
+                  "props": {
+                    "direction": "column",
+                    "gap": 3
+                  },
+                  "children": [
+                    "Heading",
+                    "Badge",
+                    "Rating",
+                    "Input",
+                    "Button"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "Tabs"
+      ]
+    }
+  },
+  "ProfilePage": {
+    "type": "ProfilePage",
+    "label": "Profile Page",
+    "comment": "Application screen: Profile Page. Composed from Avatar, Heading, Badge, Textarea, Toggle, Button.",
+    "keywords": [
+      "profilepage",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Avatar",
+      "Heading",
+      "Badge",
+      "Textarea",
+      "Toggle",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 4,
+            "align": "center"
+          },
+          "children": [
+            "Avatar",
+            "Heading",
+            "Badge"
+          ]
+        },
+        "Textarea",
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 6,
+            "align": "center"
+          },
+          "children": [
+            "Toggle",
+            "Button"
+          ]
+        }
+      ]
+    }
+  },
+  "NotificationsCenter": {
+    "type": "NotificationsCenter",
+    "label": "Notifications Center",
+    "comment": "Application screen: Notifications Center. Composed from Tabs, Card, Badge, Button, Listgroup.",
+    "keywords": [
+      "notificationscenter",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Tabs",
+      "Card",
+      "Badge",
+      "Button",
+      "Listgroup"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 3,
+            "align": "center"
+          },
+          "children": [
+            "Badge",
+            "Button"
+          ]
+        },
+        "Tabs",
+        "Listgroup",
+        {
+          "part": "Card",
+          "repeat": [
+            0,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "SearchResults": {
+    "type": "SearchResults",
+    "label": "Search Results",
+    "comment": "Application screen: Search Results. Composed from Search, Listgroup, Pagination, Heading.",
+    "keywords": [
+      "searchresults",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Search",
+      "Listgroup",
+      "Pagination",
+      "Heading"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Search",
+        "Listgroup",
+        "Pagination"
+      ]
+    }
+  },
+  "DataTableView": {
+    "type": "DataTableView",
+    "label": "Data Table View",
+    "comment": "Application screen: Data Table View. Composed from Table, Pagination, Heading.",
+    "keywords": [
+      "datatableview",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Table",
+      "Pagination",
+      "Heading"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Table",
+        "Pagination"
+      ]
+    }
+  },
+  "SurveyForm": {
+    "type": "SurveyForm",
+    "label": "Survey Form",
+    "comment": "Application screen: Survey Form. Composed from Radio, Button.",
+    "keywords": [
+      "surveyform",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Radio",
+      "Button"
+    ],
+    "propSchema": {}
+  },
+  "TodoApp": {
+    "type": "TodoApp",
+    "label": "Todo App",
+    "comment": "Application screen: Todo App. Composed from Input, Button, Listgroup.",
+    "keywords": [
+      "todoapp",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Input",
+      "Button",
+      "Listgroup"
+    ],
+    "propSchema": {}
+  },
+  "PricingSection": {
+    "type": "PricingSection",
+    "label": "Pricing Section",
+    "comment": "Application screen: Pricing Section. Composed from Card, Heading, Button.",
+    "keywords": [
+      "pricingsection",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Card",
+      "Heading",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 6
+      },
+      "children": [
+        "Heading",
+        {
+          "type": "Grid",
+          "props": {
+            "cols": 3,
+            "gap": 4
+          },
+          "children": [
+            {
+              "part": "Card",
+              "repeat": [
+                3,
+                3
+              ]
+            }
+          ]
+        },
+        "Button"
+      ]
+    }
+  },
+  "ProfileCard": {
+    "type": "ProfileCard",
+    "label": "Profile Card",
+    "comment": "Application screen: Profile Card. Composed from Avatar, Heading, Badge, Textarea, Button.",
+    "keywords": [
+      "profilecard",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Avatar",
+      "Heading",
+      "Badge",
+      "Textarea",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 4,
+            "align": "center"
+          },
+          "children": [
+            "Avatar",
+            "Heading",
+            "Badge"
+          ]
+        },
+        "Textarea",
+        "Button"
+      ]
+    }
+  },
+  "FAQ": {
+    "type": "FAQ",
+    "label": "FAQ",
+    "comment": "Application screen: FAQ. Composed from Heading, Search, Accordion.",
+    "keywords": [
+      "faq",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Search",
+      "Accordion"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Search",
+        "Accordion"
+      ]
+    }
+  },
+  "TeamMembers": {
+    "type": "TeamMembers",
+    "label": "Team Members",
+    "comment": "Application screen: Team Members. Composed from Heading, Listgroup.",
+    "keywords": [
+      "teammembers",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Listgroup"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Listgroup"
+      ]
+    }
+  },
+  "PricingTable": {
+    "type": "PricingTable",
+    "label": "Pricing Table",
+    "comment": "Application screen: Pricing Table. Composed from Heading, Table, Button.",
+    "keywords": [
+      "pricingtable",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Table",
+      "Button"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Table",
+        {
+          "type": "Stack",
+          "props": {
+            "direction": "row",
+            "gap": 3
+          },
+          "children": [
+            {
+              "part": "Button",
+              "repeat": [
+                3,
+                3
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SettingsTabs": {
+    "type": "SettingsTabs",
+    "label": "Settings Tabs",
+    "comment": "Application screen: Settings Tabs. Composed from Heading, Tabs.",
+    "keywords": [
+      "settingstabs",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Tabs"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Tabs"
+      ]
+    }
+  },
+  "OrderHistory": {
+    "type": "OrderHistory",
+    "label": "Order History",
+    "comment": "Application screen: Order History. Composed from Heading, Table, Pagination, Badge.",
+    "keywords": [
+      "orderhistory",
+      "screen",
+      "page"
+    ],
+    "category": "Organism",
+    "group": "screens",
+    "hasPart": [
+      "Heading",
+      "Table",
+      "Pagination",
+      "Badge"
+    ],
+    "propSchema": {},
+    "layout": {
+      "type": "Stack",
+      "props": {
+        "direction": "column",
+        "gap": 4
+      },
+      "children": [
+        "Heading",
+        "Table",
+        "Pagination"
+      ]
+    }
+  },
+  "Stack": {
+    "group": "layout",
+    "type": "Stack",
+    "label": "Stack",
+    "category": "Atom",
+    "uiRole": "Container",
+    "comment": "Layout primitive: flex stack (row or column) with a gap.",
+    "keywords": [
+      "stack",
+      "layout",
+      "flex",
+      "row",
+      "column"
+    ],
+    "propSchema": {
+      "direction": {
+        "type": "string",
+        "enum": [
+          "row",
+          "column"
+        ],
+        "default": "column",
+        "description": "Flex direction"
+      },
+      "gap": {
+        "type": "number",
+        "default": 4,
+        "description": "Spacing scale (4 = 1rem)"
+      },
+      "padding": {
+        "type": "number",
+        "default": 0,
+        "description": "Container inset, same scale"
+      },
+      "align": {
+        "type": "string",
+        "default": "stretch",
+        "description": "align-items"
+      }
+    }
+  },
+  "Grid": {
+    "group": "layout",
+    "type": "Grid",
+    "label": "Grid",
+    "category": "Atom",
+    "uiRole": "Container",
+    "comment": "Layout primitive: CSS grid with a fixed column count.",
+    "keywords": [
+      "grid",
+      "layout",
+      "columns",
+      "cards"
+    ],
+    "propSchema": {
+      "cols": {
+        "type": "number",
+        "default": 3,
+        "description": "Column count"
+      },
+      "gap": {
+        "type": "number",
+        "default": 4,
+        "description": "Spacing scale (4 = 1rem)"
+      },
+      "padding": {
+        "type": "number",
+        "default": 0,
+        "description": "Container inset, same scale"
+      }
+    }
+  },
+  "Region": {
+    "group": "layout",
+    "type": "Region",
+    "label": "Region",
+    "category": "Atom",
+    "uiRole": "Container",
+    "comment": "Layout primitive: semantic screen region (sidebar/header/main/footer/aside).",
+    "keywords": [
+      "region",
+      "layout",
+      "sidebar",
+      "main",
+      "area"
+    ],
+    "propSchema": {
+      "area": {
+        "type": "string",
+        "enum": [
+          "sidebar",
+          "header",
+          "main",
+          "footer",
+          "aside"
+        ],
+        "default": "main",
+        "description": "Semantic area"
+      },
+      "width": {
+        "type": "string",
+        "default": "",
+        "description": "Fixed width (empty = flex-grow)"
+      },
+      "gap": {
+        "type": "number",
+        "default": 4,
+        "description": "Spacing scale (4 = 1rem)"
+      },
+      "padding": {
+        "type": "number",
+        "default": 0,
+        "description": "Container inset, same scale"
+      }
+    }
+  }
+}

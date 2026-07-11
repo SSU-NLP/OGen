@@ -1,0 +1,82 @@
+{
+  "Select": {
+    "type": "Select", "label": "Select", "category": "Atom",
+    "comment": "Single-choice dropdown for a categorical field.",
+    "keywords": ["select", "dropdown", "choose", "category", "filter"],
+    "compatibleFieldType": ["categorical"]
+  },
+  "MultiSelect": {
+    "type": "MultiSelect", "label": "Multi Select", "category": "Atom",
+    "comment": "Choose several values of a categorical field.",
+    "keywords": ["multiselect", "tags", "multiple", "category", "filter"],
+    "compatibleFieldType": ["categorical"]
+  },
+  "Radio": {
+    "type": "Radio", "label": "Radio Group", "category": "Atom",
+    "comment": "Mutually exclusive choice over a small categorical field.",
+    "keywords": ["radio", "choice", "option", "category"],
+    "compatibleFieldType": ["categorical"]
+  },
+  "Range": {
+    "type": "Range", "label": "Range Slider", "category": "Atom",
+    "comment": "Slider for filtering a numeric field by range.",
+    "keywords": ["range", "slider", "numeric", "min", "max", "filter"],
+    "compatibleFieldType": ["numeric"]
+  },
+  "Datepicker": {
+    "type": "Datepicker", "label": "Date Picker", "category": "Organism",
+    "comment": "Pick a date or date range for a date field.",
+    "keywords": ["date", "calendar", "datepicker", "range", "filter"],
+    "compatibleFieldType": ["date"]
+  },
+  "Toggle": {
+    "type": "Toggle", "label": "Toggle", "category": "Atom",
+    "comment": "On/off switch for a boolean field.",
+    "keywords": ["toggle", "switch", "boolean", "on", "off"],
+    "compatibleFieldType": ["boolean"]
+  },
+  "Checkbox": {
+    "type": "Checkbox", "label": "Checkbox", "category": "Atom",
+    "comment": "Single boolean checkbox filter.",
+    "keywords": ["checkbox", "boolean", "check", "flag"],
+    "compatibleFieldType": ["boolean"]
+  },
+  "Search": {
+    "type": "Search", "label": "Search", "category": "Atom",
+    "comment": "Free-text search box for a text field.",
+    "keywords": ["search", "text", "query", "find", "filter"],
+    "compatibleFieldType": ["text"]
+  },
+  "Input": {
+    "type": "Input", "label": "Text Input", "category": "Atom",
+    "comment": "Text input for filtering a text field.",
+    "keywords": ["input", "text", "field", "type"],
+    "compatibleFieldType": ["text"]
+  },
+  "Dropdown": {
+    "type": "Dropdown", "label": "Dropdown (legacy)", "category": "Molecule",
+    "comment": "Legacy categorical selector. Deprecated in favour of Select.",
+    "keywords": ["dropdown", "legacy", "category", "select"],
+    "compatibleFieldType": ["categorical"],
+    "deprecated": true,
+    "hasPart": ["DropdownItem"]
+  },
+  "Table": {
+    "type": "Table", "label": "Data Table", "category": "Organism",
+    "comment": "Tabular display; each column binds a data field.",
+    "keywords": ["table", "grid", "rows", "columns", "data"],
+    "hasPart": ["TableBody", "TableBodyRow", "TableBodyCell"]
+  },
+  "FilterBar": {
+    "type": "FilterBar", "label": "Filter Bar", "category": "Organism",
+    "comment": "Container holding one filter control per filterable field.",
+    "keywords": ["filter", "bar", "controls", "toolbar"],
+    "hasPart": ["Select", "MultiSelect", "Radio", "Range", "Datepicker", "Toggle", "Checkbox", "Search", "Input"]
+  },
+  "DashboardPage": {
+    "type": "DashboardPage", "label": "Dashboard Page", "category": "Template",
+    "comment": "Top-level data dashboard: a filter bar over a data table.",
+    "keywords": ["dashboard", "page", "analytics", "data", "screen"],
+    "hasPart": ["FilterBar", "Table"]
+  }
+}

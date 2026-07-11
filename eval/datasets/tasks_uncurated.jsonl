@@ -1,0 +1,24 @@
+{"id": "unc-signup", "screen": "Sign up", "prompt": "회원가입 화면 좀 만들어줘", "gold_capabilities": ["heading-text", "text-input", "email-input", "password-input", "submit-action"]}
+{"id": "unc-login", "screen": "Login", "prompt": "로그인", "gold_capabilities": ["heading-text", "email-input", "password-input", "submit-action"]}
+{"id": "unc-reset-password", "screen": "Reset password", "prompt": "비밀번호 재설정", "gold_capabilities": ["heading-text", "email-input", "submit-action"]}
+{"id": "unc-onboarding", "screen": "Onboarding", "prompt": "가입하고 약관 동의받는 화면", "gold_capabilities": ["heading-text", "text-input", "checkbox-choice", "submit-action"]}
+{"id": "unc-profile-edit", "screen": "Profile edit", "prompt": "내 프로필 수정하는 곳", "gold_capabilities": ["heading-text", "text-input", "textarea-input", "avatar", "submit-action"]}
+{"id": "unc-settings-multi", "screen": "Settings", "prompt": "설정에서 알림이랑 테마 바꾸게 해줘", "gold_capabilities": ["heading-text", "toggle-switch", "select-dropdown", "submit-action"]}
+{"id": "unc-notif-settings", "screen": "Notification settings", "prompt": "알림 설정만 따로", "gold_capabilities": ["heading-text", "toggle-switch", "submit-action"]}
+{"id": "unc-account-delete", "screen": "Delete account", "prompt": "계정 삭제 확인 받는 거", "gold_capabilities": ["heading-text", "modal-dialog", "button-action"]}
+{"id": "unc-weekly-sales", "screen": "Sales dashboard", "prompt": "지난주 매출 한눈에 보고 싶어", "gold_capabilities": ["heading-text", "card", "data-table"]}
+{"id": "unc-admin-home", "screen": "Admin dashboard", "prompt": "관리자 대시보드 좀", "gold_capabilities": ["side-nav", "heading-text", "card", "data-table", "tabs"]}
+{"id": "unc-support-inbox", "screen": "Support inbox", "prompt": "고객 문의 들어온 거 처리하는 화면", "gold_capabilities": ["heading-text", "item-list", "data-table", "badge", "button-action"]}
+{"id": "unc-order-history", "screen": "Order history", "prompt": "주문 내역 보고 싶어", "gold_capabilities": ["heading-text", "data-table", "badge", "pagination"]}
+{"id": "unc-search-results", "screen": "Search results", "prompt": "검색 결과 보여주는 페이지", "gold_capabilities": ["search-input", "heading-text", "item-list", "pagination"]}
+{"id": "unc-blog-list", "screen": "Blog list", "prompt": "블로그 글 목록", "gold_capabilities": ["heading-text", "item-list", "badge", "pagination"]}
+{"id": "unc-team-online", "screen": "Team list", "prompt": "팀원들 목록이랑 누가 온라인인지 보여줘", "gold_capabilities": ["heading-text", "item-list", "avatar", "badge"]}
+{"id": "unc-product-detail", "screen": "Product detail", "prompt": "상품 하나 자세히 보여주는 페이지", "gold_capabilities": ["heading-text", "carousel", "badge", "rating", "button-action"]}
+{"id": "unc-pricing", "screen": "Pricing", "prompt": "요금제 비교해서 보여줘", "gold_capabilities": ["heading-text", "card", "badge", "button-action"]}
+{"id": "unc-checkout", "screen": "Checkout", "prompt": "결제하는 화면 만들어줘", "gold_capabilities": ["heading-text", "text-input", "select-dropdown", "payment-fields", "summary-panel", "submit-action"]}
+{"id": "unc-contact", "screen": "Contact form", "prompt": "문의하기 폼", "gold_capabilities": ["heading-text", "text-input", "email-input", "textarea-input", "submit-action"]}
+{"id": "unc-feedback", "screen": "Feedback", "prompt": "피드백 받는 폼", "gold_capabilities": ["heading-text", "textarea-input", "rating", "submit-action"]}
+{"id": "unc-survey", "screen": "Survey", "prompt": "설문 만들어줘", "gold_capabilities": ["heading-text", "radio-choice", "checkbox-choice", "submit-action"]}
+{"id": "unc-calendar-event", "screen": "New event", "prompt": "일정 추가하는 거", "gold_capabilities": ["heading-text", "text-input", "date-input", "submit-action"]}
+{"id": "unc-file-upload", "screen": "File upload", "prompt": "파일 올리는 화면", "gold_capabilities": ["heading-text", "file-upload", "button-action"]}
+{"id": "unc-faq", "screen": "FAQ", "prompt": "자주 묻는 질문 페이지", "gold_capabilities": ["heading-text", "accordion", "search-input"]}

@@ -1,0 +1,32 @@
+{"id": "login", "screen": "Login screen", "prompt": "Create a login screen where a user enters their email and password and signs in.", "gold_capabilities": ["email-input", "password-input", "submit-action"]}
+{"id": "signup", "screen": "Sign-up form", "prompt": "Build a sign-up form asking for full name, email, and a password, with a create-account button.", "gold_capabilities": ["text-input", "email-input", "password-input", "submit-action"]}
+{"id": "todo", "screen": "Todo app", "prompt": "Make a to-do list where I can type a new task, add it, and check off tasks as done.", "gold_capabilities": ["text-input", "submit-action", "checkable-list"]}
+{"id": "settings-form", "screen": "Settings form", "prompt": "Design a settings panel with a notifications on/off toggle, a language dropdown, and a save button.", "gold_capabilities": ["toggle-switch", "select-dropdown", "submit-action"]}
+{"id": "profile-card", "screen": "Profile card", "prompt": "Show a user profile card with the user's avatar, their name as a heading, and a 'Pro' status badge.", "gold_capabilities": ["avatar", "heading-text", "badge"]}
+{"id": "data-table", "screen": "Data table view", "prompt": "Create a table of users with columns and rows, plus page navigation at the bottom.", "gold_capabilities": ["data-table", "pagination"]}
+{"id": "dashboard", "screen": "Dashboard", "prompt": "Build a dashboard with a few metric cards at the top and tabs to switch between overview and details.", "gold_capabilities": ["stat-card", "tabs"]}
+{"id": "search-results", "screen": "Search results page", "prompt": "Make a search results page with a search box, a list of results, and pagination.", "gold_capabilities": ["search-input", "item-list", "pagination"]}
+{"id": "contact-form", "screen": "Contact form", "prompt": "Create a contact form with a name field, an email field, a multi-line message box, and a send button.", "gold_capabilities": ["text-input", "email-input", "textarea-input", "submit-action"]}
+{"id": "kanban", "screen": "Kanban board", "prompt": "Build a kanban board with columns of task cards.", "gold_capabilities": ["kanban-board"]}
+{"id": "top-nav", "screen": "Top navigation bar", "prompt": "Create a top navigation bar for the app header.", "gold_capabilities": ["top-nav"]}
+{"id": "side-nav", "screen": "Sidebar navigation", "prompt": "Make a vertical sidebar navigation menu with several sections.", "gold_capabilities": ["side-nav"]}
+{"id": "alert", "screen": "Alert notification", "prompt": "Show a warning alert message telling the user their session is about to expire.", "gold_capabilities": ["alert-feedback"]}
+{"id": "confirm-modal", "screen": "Confirmation dialog", "prompt": "Create a confirmation dialog asking 'Delete this item?' with confirm and cancel buttons.", "gold_capabilities": ["modal-dialog", "button-action"]}
+{"id": "booking-date", "screen": "Date booking", "prompt": "Build a small booking form to pick a date and confirm the reservation.", "gold_capabilities": ["date-input", "submit-action"]}
+{"id": "survey-radio", "screen": "Survey question", "prompt": "Make a survey question with single-choice radio options and a submit button.", "gold_capabilities": ["radio-choice", "submit-action"]}
+{"id": "preferences-checkbox", "screen": "Preferences", "prompt": "Create a preferences screen with a set of checkbox options and a save button.", "gold_capabilities": ["checkbox-choice", "submit-action"]}
+{"id": "breadcrumb-nav", "screen": "Breadcrumb navigation", "prompt": "Add a breadcrumb navigation trail showing Home / Library / Current page.", "gold_capabilities": ["breadcrumb"]}
+{"id": "volume-settings", "screen": "Audio settings", "prompt": "Make an audio settings panel with a volume slider and a mute on/off toggle.", "gold_capabilities": ["slider-input", "toggle-switch"]}
+{"id": "tabbed-content", "screen": "Tabbed content", "prompt": "Create a tabbed section that switches between three content panels.", "gold_capabilities": ["tabs"]}
+{"id": "newsletter", "screen": "Newsletter signup", "prompt": "Build a newsletter signup with an email field and a subscribe button.", "gold_capabilities": ["email-input", "submit-action"]}
+{"id": "pricing-cards", "screen": "Pricing cards", "prompt": "Show three pricing tier cards side by side.", "gold_capabilities": ["card"]}
+{"id": "empty-state", "screen": "Empty state", "prompt": "Create an empty-state placeholder for when there are no results yet.", "gold_capabilities": ["empty-state"]}
+{"id": "upload-progress", "screen": "Upload progress", "prompt": "Show an upload-in-progress screen with a progress indicator.", "gold_capabilities": ["progress"]}
+{"id": "image-carousel", "screen": "Image carousel", "prompt": "Create an image carousel that slides through several product photos.", "gold_capabilities": ["carousel"]}
+{"id": "faq-accordion", "screen": "FAQ accordion", "prompt": "Build an FAQ section with collapsible accordion items that expand on click.", "gold_capabilities": ["accordion"]}
+{"id": "product-rating", "screen": "Product rating", "prompt": "Add a 5-star product rating control that lets the user pick a score.", "gold_capabilities": ["rating"]}
+{"id": "file-upload-form", "screen": "File upload form", "prompt": "Make a form with a file upload dropzone and a submit button.", "gold_capabilities": ["file-upload", "submit-action"]}
+{"id": "video-player", "screen": "Video player", "prompt": "Create a page with an embedded video player and play controls.", "gold_capabilities": ["video-player"]}
+{"id": "analytics-chart", "screen": "Analytics chart", "prompt": "Build an analytics panel showing a line chart of weekly active users.", "gold_capabilities": ["chart"]}
+{"id": "checkout-wizard", "screen": "Checkout wizard", "prompt": "Create a multi-step checkout wizard with a stepper showing steps 1-2-3.", "gold_capabilities": ["stepper-wizard"]}
+{"id": "theme-color-picker", "screen": "Theme color picker", "prompt": "Make a theme settings panel with a color picker to choose an accent color.", "gold_capabilities": ["color-picker"]}

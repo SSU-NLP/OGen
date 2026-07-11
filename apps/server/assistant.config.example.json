@@ -1,0 +1,8 @@
+{
+  "model": "openai/gpt-4o-mini",
+  "base_url": "https://YOUR-OPENROUTER-PROXY.example/v1",
+  "api_key": "env:ASSISTANT_API_KEY",
+  "temperature": 0,
+  "extra_body": { "chat_template_kwargs": { "enable_thinking": false } },
+  "_comment": "Big tool-calling model for the Zero-UI assistant agent (LangGraph). The engine's on-device fill model is configured separately via OGEN_MODEL/OPENAI_* in .env. NOTES: use the model's *served* name (vLLM --served-model-name), not the HF path. api_key may be a literal or 'env:VAR_NAME' so secrets stay out of this file. 'extra_body' is forwarded into the request — for Qwen3 set chat_template_kwargs.enable_thinking=false or thinking tokens eat the budget and no tool call is emitted. If this file is absent the agent falls back to OPENAI_*/OGEN_MODEL."
+}

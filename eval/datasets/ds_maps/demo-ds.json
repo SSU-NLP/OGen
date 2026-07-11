@@ -1,0 +1,133 @@
+{
+  "_comment": "DS-A (demo-ds) realization map: capability -> acceptable component ids. Every id is auto-validated against the DS catalog by eval/validate_dataset.py; unknown ids are dropped + reported. Capabilities with an empty list are unsupported by DS-A (=> tasks needing them are out_of_catalog).",
+  "text-input": [
+    "Input",
+    "FormField"
+  ],
+  "email-input": [
+    "EmailField",
+    "EmailInput",
+    "Input"
+  ],
+  "password-input": [
+    "PasswordField",
+    "PasswordInput"
+  ],
+  "search-input": [
+    "SearchField",
+    "SearchInput",
+    "SearchBar"
+  ],
+  "textarea-input": [
+    "Textarea"
+  ],
+  "submit-action": [
+    "SubmitButton",
+    "Button"
+  ],
+  "button-action": [
+    "Button",
+    "IconButton"
+  ],
+  "select-dropdown": [
+    "Select",
+    "SelectField"
+  ],
+  "radio-choice": [
+    "RadioGroup",
+    "Radio"
+  ],
+  "checkbox-choice": [
+    "CheckboxGroup",
+    "Checkbox"
+  ],
+  "toggle-switch": [
+    "ToggleSwitch",
+    "ToggleField"
+  ],
+  "slider-input": [
+    "Slider"
+  ],
+  "date-input": [
+    "DatePicker"
+  ],
+  "item-list": [
+    "List"
+  ],
+  "checkable-list": [
+    "TodoList"
+  ],
+  "data-table": [
+    "Table"
+  ],
+  "tabs": [
+    "Tabs"
+  ],
+  "pagination": [
+    "Pagination"
+  ],
+  "breadcrumb": [
+    "Breadcrumbs"
+  ],
+  "top-nav": [
+    "TopNav"
+  ],
+  "side-nav": [
+    "SideNav"
+  ],
+  "card": [
+    "Card"
+  ],
+  "stat-card": [
+    "StatCard"
+  ],
+  "alert-feedback": [
+    "Alert"
+  ],
+  "modal-dialog": [
+    "Modal"
+  ],
+  "avatar": [
+    "Avatar"
+  ],
+  "badge": [
+    "Badge",
+    "Chip",
+    "Tag"
+  ],
+  "progress": [
+    "ProgressBar",
+    "Spinner"
+  ],
+  "heading-text": [
+    "Heading",
+    "Text"
+  ],
+  "kanban-board": [
+    "KanbanBoard"
+  ],
+  "empty-state": [
+    "EmptyState"
+  ],
+  "carousel": [],
+  "accordion": [],
+  "rating": [],
+  "file-upload": [],
+  "video-player": [],
+  "chart": [],
+  "stepper-wizard": [],
+  "color-picker": [],
+  "data-filter": [
+    "Select",
+    "SelectField"
+  ],
+  "summary-panel": [
+    "Card",
+    "StatCard"
+  ],
+  "payment-fields": [
+    "Input",
+    "FormField"
+  ],
+  "form-validation": []
+}

@@ -1,0 +1,30 @@
+/* Tailwind v4 entry for the flowbite-real regime.
+ * Scoped to the /render route (imported only by src/routes/render/+layout.svelte)
+ * so Tailwind's preflight reset does NOT disturb the demo-ds chat / design-studio apps.
+ * @source makes Tailwind scan flowbite-svelte's compiled output so the utility classes
+ * its components reference are generated into this stylesheet (otherwise: unstyled). */
+@import 'tailwindcss';
+@source '../node_modules/flowbite-svelte/dist';
+
+/* Force class-based dark mode so OS dark preference never activates dark: utilities.
+ * The render page has no .dark ancestor → all dark: variants are inert by default.
+ * Add class="dark" to <html> to opt in explicitly if ever needed. */
+@variant dark (&:is(.dark *));
+
+/* flowbite-svelte components reference a `primary` palette that Tailwind v4 does not
+ * define by default. Without it, the bg-primary and text-primary utilities generate no
+ * rules and components render invisibly (white on white). This is flowbite-svelte's
+ * default blue brand scale, declared as Tailwind v4 theme colors. */
+@theme {
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  --color-primary-950: #172554;
+}

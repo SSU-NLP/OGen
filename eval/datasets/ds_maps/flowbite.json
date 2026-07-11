@@ -1,0 +1,128 @@
+{
+  "_comment": "Flowbite-Svelte (DS-B) capability map. All ids auto-validated against the 185-component catalog. Empty = unsupported by Flowbite (=> out_of_catalog). Note the portability flip vs DS-A: Flowbite HAS carousel/accordion/rating/file-upload (in) but lacks a Todo/StatCard/Kanban/EmptyState composite (out).",
+  "text-input": [
+    "Input"
+  ],
+  "email-input": [
+    "Input"
+  ],
+  "password-input": [
+    "Input"
+  ],
+  "search-input": [
+    "Search",
+    "Input"
+  ],
+  "textarea-input": [
+    "Textarea"
+  ],
+  "submit-action": [
+    "Button",
+    "GradientButton"
+  ],
+  "button-action": [
+    "Button",
+    "GradientButton"
+  ],
+  "select-dropdown": [
+    "Select",
+    "Dropdown"
+  ],
+  "radio-choice": [
+    "Radio"
+  ],
+  "checkbox-choice": [
+    "Checkbox"
+  ],
+  "toggle-switch": [
+    "Toggle"
+  ],
+  "slider-input": [
+    "Range"
+  ],
+  "date-input": [
+    "Datepicker"
+  ],
+  "item-list": [
+    "List",
+    "Listgroup"
+  ],
+  "checkable-list": [],
+  "data-table": [
+    "Table"
+  ],
+  "tabs": [
+    "Tabs"
+  ],
+  "pagination": [
+    "Pagination"
+  ],
+  "breadcrumb": [
+    "Breadcrumb"
+  ],
+  "top-nav": [
+    "Navbar"
+  ],
+  "side-nav": [
+    "Sidebar"
+  ],
+  "card": [
+    "Card"
+  ],
+  "stat-card": [],
+  "alert-feedback": [
+    "Alert",
+    "Toast"
+  ],
+  "modal-dialog": [
+    "Modal"
+  ],
+  "avatar": [
+    "Avatar"
+  ],
+  "badge": [
+    "Badge"
+  ],
+  "progress": [
+    "Progressbar",
+    "Spinner"
+  ],
+  "heading-text": [
+    "Heading",
+    "P"
+  ],
+  "kanban-board": [],
+  "empty-state": [],
+  "carousel": [
+    "Carousel"
+  ],
+  "accordion": [
+    "Accordion"
+  ],
+  "rating": [
+    "Rating",
+    "AdvancedRating"
+  ],
+  "file-upload": [
+    "Fileupload",
+    "Dropzone"
+  ],
+  "video-player": [],
+  "chart": [],
+  "stepper-wizard": [],
+  "color-picker": [],
+  "data-filter": [
+    "Select",
+    "Search",
+    "Dropdown"
+  ],
+  "summary-panel": [
+    "Card"
+  ],
+  "payment-fields": [
+    "Input"
+  ],
+  "form-validation": [
+    "Helper"
+  ]
+}
