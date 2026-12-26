@@ -202,3 +202,23 @@ Set `OPENAI_BASE_URL` to a local model server and `OGEN_MODEL` to a small model 
   url    = {https://github.com/SSU-NLP/OGen}
 }
 ```
+
+## Acknowledgments
+
+This work was supported by the Korea Internet & Security Agency (KISA) grant funded by the Korea government (PIPC) (No. RS-2026-25526342, Development of Technologies for Preventing Sensitive Information Inference and Risk Assessment in Foundation Model Operations).
+
+This work was also supported by the National Research Foundation of Korea (NRF) grant funded by the Korea government (MSIT) (RS-2026-25483747).
+
+This research was supported by the Culture, Sports and Tourism R&D Program through the Korea Creative Content Agency grant funded by the Ministry of Culture, Sports and Tourism in 2026 (Project Name: Develop AI agent technology to connect knowledge through public cultural facility-based discussion and communication, Project Number: RS-2026-25520645).
+
+This work was supported by the Institute of Information & Communications Technology Planning & Evaluation(IITP)-Innovative Human Resource Development for Local Intellectualization program grant funded by the Korea government(MSIT) (IITP-2026-RS-2022-00156360).
+
+Lastly, we gratefully acknowledge VESSL for providing GPU resources.
+
+<p align="center">
+  <img src="assets/vessl_logo.svg" alt="VESSL AI" width="200" />
+</p>
+
+## License
+
+OGen is released under the [MIT License](https://opensource.org/license/mit).
