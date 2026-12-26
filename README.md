@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/TypeScript-5.9-blue?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Svelte-5-orange?logo=svelte&logoColor=white" alt="Svelte" />
   <img src="https://img.shields.io/badge/FastAPI-green?logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/License-MIT-yellow" alt="License" />
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
 
 ---
@@ -215,4 +215,6 @@ Lastly, we gratefully acknowledge VESSL for providing GPU resources.
 
 ## License
 
-OGen is released under the [MIT License](https://opensource.org/license/mit).
+Released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). See [LICENSE](LICENSE) for the full text.
+
+Anyone may use, share, and adapt this work for research and other non-commercial purposes, with attribution and under the same license. Commercial use is not permitted.
